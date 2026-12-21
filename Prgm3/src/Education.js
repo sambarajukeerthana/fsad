@@ -1,3 +1,8 @@
+npx create-react-app resume
+cd resume
+code .
+npm start
+
 import React from "react";
 
 class EdTable extends React.Component {
